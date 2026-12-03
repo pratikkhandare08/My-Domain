@@ -1,2 +1,2 @@
 # My-Domain
-MY FOMAIN
+MY DOMAIN
